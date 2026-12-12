@@ -1,3 +1,3 @@
 fn main() {
-    println!("Hello from RoboStudio Rust!");
+    println!("RoboStudio Rust project");
 }

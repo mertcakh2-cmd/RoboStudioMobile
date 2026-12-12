@@ -1,6 +1,5 @@
 #include <iostream>
-
 int main() {
-    std::cout << "Hello from RoboStudio C++!\n";
+    std::cout << "RoboStudio C++ project\n";
     return 0;
 }

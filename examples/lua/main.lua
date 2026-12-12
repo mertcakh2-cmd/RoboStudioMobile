@@ -1,2 +1,1 @@
-local message = "Hello from RoboStudio Lua!"
-print(message)
+print("RoboStudio Lua project")

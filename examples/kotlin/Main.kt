@@ -1,3 +1,3 @@
 fun main() {
-    println("Hello from RoboStudio Kotlin!")
+    println("RoboStudio Kotlin project")
 }

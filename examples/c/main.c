@@ -1,6 +1,5 @@
 #include <stdio.h>
-
 int main(void) {
-    printf("Hello from RoboStudio C!\n");
+    puts("RoboStudio C project");
     return 0;
 }
