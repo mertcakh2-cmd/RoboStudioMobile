@@ -1,28 +1,52 @@
 # RoboStudio Mobile
 
-Mobile-first Roblox development workspace built with Rust and Slint.
+An Android-first Roblox development workspace built with Kotlin,
+Jetpack Compose and Material 3.
 
-## Current starter features
-- Android ARM64 project
-- Dark mobile interface
-- Project workspace
-- Script editor UI
-- MCP endpoint settings UI
-- Roblox credential entry screen
+## Included
 
-## Not yet implemented
-- Roblox OAuth PKCE
-- Secure token storage and verification
-- MCP JSON-RPC transport
-- Luau runtime
-- RBXL/RBXLX import/export
-- Roblox publishing API
-- Android document picker
+- Dark Material 3 interface
+- Mobile dashboard
+- Project creation UI
+- Luau source editor
+- Script export
+- Explorer-style service tree
+- Android document picker for place files
+- MCP endpoint configuration screen
+- Account authorization setup screen
+- Publishing setup screen
+- GitHub Actions APK builds and releases
 
-Never request or store Roblox session cookies.
-An Open Cloud API key is not equivalent to Roblox account OAuth.
+## Android requirements
 
-## Android build
+- Android 8.0 or newer
+- Minimum SDK 26
+- ARM64 supported
+- Java 17
+- Android Gradle Plugin 8.7.3
+- Kotlin 2.0.21
 
-cargo install cargo-apk2
-cargo apk2 build --target aarch64-linux-android --lib --release
+## Build
+
+```sh
+gradle :app:assembleDebug
+```
+
+## Important limitations
+
+This is not the proprietary Roblox Studio engine.
+
+Not yet implemented:
+- Roblox OAuth PKCE exchange and token storage
+- Luau virtual machine
+- Roblox 3D engine and physics
+- Complete RBXL/RBXLX parsing and serialization
+- MCP JSON-RPC transport and tool discovery
+- Roblox Open Cloud publishing
+- Studio plugin compatibility
+
+The current document picker can select place files. It does not claim
+to parse or edit all Roblox place formats.
+
+Never request Roblox session cookies.
+Use official OAuth and Open Cloud APIs.
